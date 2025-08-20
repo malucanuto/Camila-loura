@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<!--Maria Luiza 2ºD 13/08/2025-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Camila Loures</title>
+
+    <!-- Bootstrap e Ícones -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Fonte moderna do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fdfdfd;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #7d3cff, #00c6ff);
+        }
+
+        .nav-img {
+            height: 60px;
+        }
+
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 10px;
+        }
+
+        .nav-link:hover {
+            color: #ffe600 !important;
+        }
+
+        .menu-acessibilidade .btn {
+            margin-left: 5px;
+        }
+
+        .inicio-fundo {
+            background: linear-gradient(120deg, #7d3cff, #00c6ff);
+            border-radius: 20px;
+            padding: 40px;
+            color: white;
+        }
+
+        .botao-inicio {
+            background: #ffe600;
+            border: none;
+            color: #333;
+        }
+
+        .secao-tropicalia img {
+            border: 5px solid #7d3cff;
+        }
+
+        .fundo-galeria {
+            background: #fafafa;
+            border-radius: 15px;
+            padding: 20px;
+        }
+
+        .formulario {
+            background: #f8f9fa;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background: #7d3cff;
+            color: white;
+        }
+
+        footer i {
+            font-size: 2rem;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        footer i:hover {
+            color: #ffe600;
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="p-3">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="camila-loures_4ac9a55b.jpg" class="nav-img" alt="Logo Camila Loures">
+
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#camila-loures">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-warning fw-bold">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="d-inline-block">
+                    <button id="aumentar-fonte" class="btn btn-light fw-bold">A +</button>
+                    <button id="diminuir-fonte" class="btn btn-light fw-bold">A -</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main class="container my-5">
+
+        <!-- Início -->
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex flex-column flex-lg-row justify-content-between align-items-center">
+                <div class="text-center text-lg-start">
+                    <h1 class="display-4 fw-bold">Bem-vindos ao mundo de</h1>
+                    <img src="img/logo-2.png" class="mb-3 img-fluid" alt="Camila Loures">
+                    <a href="#camila-loures" class="btn btn-lg botao-inicio fw-semibold rounded-pill">Quero conhecer!</a>
+                </div>
+                <img src="camila-loures_4ac9a55b.jpg" alt="Camila Loures"
+                    title="Camila Loures" class="img-fluid mt-4 mt-lg-0 rounded-4 shadow">
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section id="camila-loures" class="my-5 secao-tropicalia">
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center">
+                    <img src="WhatsApp Image 2025-08-20 at 07.36.42 (1).jpeg" class="rounded-circle shadow-lg" alt="Foto Camila Loures" width="280"
+                        height="330" loading="lazy">
+                </div>
+                <div class="col-lg-8 mt-4 mt-lg-0">
+                    <h2 class="fw-bold">Quem é Camila Loures?</h2>
+                    <p class="lead">Camila de Almeida Loures (Belo Horizonte, 7 de fevereiro de 1995) é uma
+                        <strong>youtuber, influenciadora digital, cantora e atriz brasileira</strong>.
+                        Ela começou sua carreira no YouTube e hoje já soma mais de 15 milhões de inscritos,
+                        além do título de maior Youtuber da América Latina.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria">
+            <h2 class="text-center fw-bold pt-5">Galeria</h2>
+            <div class="container mt-4 fundo-galeria">
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <img src="WhatsApp Image 2025-08-20 at 07.36.42 (2).jpeg"
+                            class="img-fluid rounded-4 shadow-sm" alt="">
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <img src="WhatsApp Image 2025-08-20 at 07.36.42.jpeg"
+                            class="img-fluid rounded-4 shadow-sm" alt="">
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <img src="WhatsApp Image 2025-08-20 at 07.53.59 (1).jpeg"
+                            class="img-fluid rounded-4 shadow-sm" alt="">
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <img src="WhatsApp Image 2025-08-20 at 07.54.01 (1).jpeg"
+                            class="img-fluid rounded-4 shadow-sm" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="my-5">
+            <div class="container d-flex justify-content-center">
+                <div class="col-md-8 col-lg-6 formulario rounded-4">
+                    <h2 class="mb-4 fw-bold text-center">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-center p-4">
+        <p class="mb-1">Me siga nas redes sociais:</p>
+        <a href="https://instagram.com" target="_blank" class="text-white"><i class="bi bi-instagram"></i></a>
+        <p class="mt-3">Desenvolvido por <strong>Maria Luiza Canuto</strong>.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
